@@ -1,0 +1,6 @@
+{
+  "name": "Jardin Élégance",
+  "description": "Private bilingual (AR/FR) gardening business management app for customer profiles, garden galleries, service interventions, appointments, and secure backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
